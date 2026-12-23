@@ -61,19 +61,7 @@ Hello! This is Wenjie Wei😀. I am currently a Research Fellow at the National 
 </ul>
 </div>
 
-# 📝 Publications
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">SCIENCE CHINA Information Sciences</div><img src='images/scis26.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-Event-driven learning for spiking neural networks ![](https://img.shields.io/badge/CCF--A-darkblue)
-
-**Wenjie Wei**, Malu Zhang<sup>&#9993;</sup>, Jilin Zhang, Ammar Belatreche, Jibin Wu, Zijing Xu, Xuerui Qiu, Hong Chen, Yang Yang, Haizhou Li
-
-- [![](https://img.shields.io/badge/Paper-fff?logo=readthedocs&logoColor=000)]([https://openreview.net/pdf?id=L5llQD0nMf](https://arxiv.org/pdf/2403.00270))
-</div>
-</div>
-
+# 📝 Selected Publications {#-publications}
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='images/iclr26.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -82,10 +70,9 @@ TP-Spikformer: Token Pruned Spiking Transformer ![](https://img.shields.io/badge
 
 **Wenjie Wei**, Xiaolong Zhou, Malu Zhang<sup>&#9993;</sup>, Ammar Belatreche, Qian Sun, Yimeng Shan, Dehao Zhang, Zijian Zhou, Zeyu Ma, Yang Yang, Haizhou Li
 
-- [![](https://img.shields.io/badge/Paper-fff?logo=readthedocs&logoColor=000)](https://openreview.net/pdf?id=L5llQD0nMf) \| [![](https://img.shields.io/badge/Code-fff?logo=github&logoColor=000)]([https://github.com/Wenjie-Wei/QP-SNN](https://github.com/xlzhou126/TP-Spikformer))
+- [![](https://img.shields.io/badge/Paper-fff?logo=readthedocs&logoColor=000)](https://openreview.net/pdf?id=L5llQD0nMf) \| [![](https://img.shields.io/badge/Code-fff?logo=github&logoColor=000)](https://github.com/xlzhou126/TP-Spikformer)
 </div>
 </div>
-
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2025</div><img src='images/nips25.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -109,17 +96,6 @@ QP-SNNs: Quantized and Pruned Spiking Neural Networks ![](https://img.shields.io
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACM MM 2024</div><img src='images/mm24.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-Q-SNNs: Quantized Spiking Neural Networks ![](https://img.shields.io/badge/CCF--A-darkblue)
-
-**Wenjie Wei**, Yu Liang, Ammar Belatreche, Yichen Xiao, Honglin Cao, Zhenbang Ren, Guoqing Wang, Malu Zhang<sup>&#9993;</sup>, Yang Yang
-
-- [![](https://img.shields.io/badge/Paper-fff?logo=readthedocs&logoColor=000)](https://arxiv.org/pdf/2406.13672) \| [![](https://img.shields.io/badge/Code-fff?logo=github&logoColor=000)](https://github.com/Wenjie-Wei/Q-SNNs)
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2023</div><img src='images/iccv23.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -130,7 +106,6 @@ Temporal-coded spiking neural networks with dynamic firing threshold: Learning w
 - [![](https://img.shields.io/badge/Paper-fff?logo=readthedocs&logoColor=000)](https://openaccess.thecvf.com/content/ICCV2023/papers/Wei_Temporal-Coded_Spiking_Neural_Networks_with_Dynamic_Firing_Threshold_Learning_with_ICCV_2023_paper.pdf) \| [![](https://img.shields.io/badge/Code-fff?logo=github&logoColor=000)](https://github.com/Wenjie-Wei/DTA-TTFS)
 </div>
 </div>
-
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026 Spotlight</div><img src='images/icml26.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -143,36 +118,7 @@ Zijian Zhou, **Wenjie Wei**<sup>&#9993;</sup>, Yu Liang, Jialin Li, Ammar Belatr
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ACM MM 2025</div><img src='images/mm25.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-Temporal-coded Spiking Transformer. ![](https://img.shields.io/badge/CCF--A-darkblue)
-  
-Qian Sun, Chengzhuo Lu, Wenyu Chen, **Wenjie Wei**<sup>&#9993;</sup>, Jingya Wang, Jieyuan Zhang, Xiaoli Liu, Yalan Ye, Yang Yang, Malu Zhang
-- [![](https://img.shields.io/badge/Paper-fff?logo=readthedocs&logoColor=000)](https://dl.acm.org/doi/pdf/10.1145/3746027.3754545)
-</div>
-</div>
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Neural Networks</div><img src='images/eeg.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-Spiking Neural Networks for EEG Signal Analysis: From Theory to Practice ![](https://img.shields.io/badge/IF:6.3-darkblue)
-
-Siqi Cai, Zheyuan Lin, Xiaoli Liu, **Wenjie Wei**<sup>&#9993;</sup>, Shuai Wang, Malu Zhang, Tanja Schultz, Haizhou Li
-- [![](https://img.shields.io/badge/Paper-fff?logo=readthedocs&logoColor=000)](https://www.sciencedirect.com/science/article/pii/S089360802501007X) \| [![](https://img.shields.io/badge/Code-fff?logo=github&logoColor=000)](https://github.com/i-spoon/EEG-Spiking-Network)
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Neural Networks</div><img src='images/nn25.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-ESTSformer: Efficient Spatio-Temporal Spiking Transformer. ![](https://img.shields.io/badge/IF:6.3-darkblue)
-  
-Chengzhuo Lu, Huilin Du, **Wenjie Wei**<sup>&#9993;</sup>, Qian Sun, Yuchen Wang, Dingyi Zeng, Wenyu Chen, Malu Zhang, Yang Yang
-- [![](https://img.shields.io/badge/Paper-fff?logo=readthedocs&logoColor=000)](https://www.sciencedirect.com/science/article/abs/pii/S0893608025006665)
-</div>
-</div>
-
-
+[Full publication list on Google Scholar](https://scholar.google.com/citations?user=OIZR2YYAAAAJ)
 
 # 🏆 Honors and Awards
 - 2025.12: Outstanding Graduate, University of Electronic Science and Technology of China.
