@@ -34,32 +34,10 @@ Hello! This is Wenjie Wei😀. I am currently a Research Fellow at the National 
   
 # 🔥 News
 
-<div style="max-height: 300px; overflow-y: auto; padding-right: 10px; line-height: 1.53;">
-
-<ul style="margin-top: 0; padding-left: 20px;">
-  <li style="margin-bottom: 3px;"><em>2026.07</em>: 🎉🎉 Joined NUS as a Research Fellow.</li>
-  <li style="margin-bottom: 3px;"><em>2026.05</em>: 👩🏻‍🎓👩🏻‍🎓 Passed my Ph.D. dissertation defense with all excellent evaluations.</li>
-  <li style="margin-bottom: 3px;"><em>2026.05</em>: 🎉🎉 Four papers are accepted by ICML-2026.</li>
-  <li style="margin-bottom: 3px;"><em>2026.04</em>: 🎉🎉 One paper is accepted by SCIENCE CHINA Information Sciences.</li>
-  <li style="margin-bottom: 3px;"><em>2026.03</em>: 🙏🏻🙏🏻 Submitted my Ph.D. dissertation.</li> 
-  <li style="margin-bottom: 3px;"><em>2026.02</em>: 🎉🎉 One paper is accepted by CVPR-2026.</li>
-  <li style="margin-bottom: 3px;"><em>2026.01</em>: 🎉🎉 One paper is accepted by ICLR-2026.</li>
-  <li style="margin-bottom: 3px;"><em>2026.01</em>: 🎉🎉 Two papers are accepted by ICASSP-2026.</li>
-  <li style="margin-bottom: 3px;"><em>2025.11</em>: 🎉🎉 Two papers are accepted by AAAI-2026.</li>
-  <li style="margin-bottom: 3px;"><em>2025.09</em>: 🎉🎉 One survey paper about EEG and SNNs is accepted by Neural Networks.</li>
-  <li style="margin-bottom: 3px;"><em>2025.09</em>: 🎉🎉 Three papers are accepted by NeurIPS-2025.</li>
-  <li style="margin-bottom: 3px;"><em>2025.09</em>: 🎉🎉 One survey paper about photonic chips and SNNs is accepted by Nanophotonics.</li>
-  <li style="margin-bottom: 3px;"><em>2025.08</em>: 🎉🎉 One paper is accepted by IEEE Transactions on Evolutionary Computation.</li>
-  <li style="margin-bottom: 3px;"><em>2025.07</em>: 🎉🎉 One paper is accepted by ACM MM-2025.</li>
-  <li style="margin-bottom: 3px;"><em>2025.06</em>: 🎉🎉 One paper is accepted by Neural Networks.</li>
-  <li style="margin-bottom: 3px;"><em>2025.05</em>: 🎉🎉 One paper is accepted by ICML-2025.</li>
-  <li style="margin-bottom: 3px;"><em>2025.04</em>: 🎉🎉 One paper is accepted by IJCAI-2025.</li>
-  <li style="margin-bottom: 3px;"><em>2025.02</em>: 🎉🎉 One paper is accepted by CVPR-2025.</li>
-  <li style="margin-bottom: 3px;"><em>2025.01</em>: 🎉🎉 Two papers are accepted by ICLR-2025.</li>
-  <li style="margin-bottom: 3px;"><em>2024.12</em>: 🎉🎉 One paper is accepted by AAAI-2025.</li>
-  <li style="margin-bottom: 3px;"><em>2024.12</em>: 🎉🎉 Created my personal homepage.</li>
-</ul>
-</div>
+- *2026.07*: Joined NUS as a Research Fellow.
+- *2026.05*: Passed my Ph.D. dissertation defense.
+- *2026.03*: Submitted my Ph.D. dissertation.
+- *2024.12*: Created my personal homepage.
 
 <h1 id="-publications">📝 Selected Publications</h1>
 
