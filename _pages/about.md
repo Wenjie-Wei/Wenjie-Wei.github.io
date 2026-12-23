@@ -45,14 +45,14 @@ Temporal-coded spiking neural networks with dynamic firing threshold: Learning w
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2025</div><img src='images/iclr25.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICML 2026 Spotlight</div><img src='images/icml26.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-QP-SNNs: Quantized and Pruned Spiking Neural Networks ![](https://img.shields.io/badge/CCF--A-darkblue)
+SmoothSpike: Spiking Transformer with Learnable Hadamard Transformation ![](https://img.shields.io/badge/CCF--A-darkblue)
 
-**Wenjie Wei**, Malu Zhang<sup>&#9993;</sup>, Zijian Zhou, Ammar Belatreche, Yimeng Shan, Yu Liang, Honglin Cao, Jieyuan Zhang, Yang Yang
+Zijian Zhou, **Wenjie Wei**<sup>&#9993;</sup>, Yu Liang, Jialin Li, Ammar Belatreche, Honglin Cao, Shuai Wang, Malu Zhang, Yang Yang, Haizhou Li
 
-- [![](https://img.shields.io/badge/Paper-fff?logo=readthedocs&logoColor=000)](https://openreview.net/pdf?id=MiPyle6Jef) \| [![](https://img.shields.io/badge/Code-fff?logo=github&logoColor=000)](https://github.com/Wenjie-Wei/QP-SNN)
+- [![](https://img.shields.io/badge/Paper-fff?logo=readthedocs&logoColor=000)](https://openreview.net/pdf?id=UoUKCLHjRa) \| [![](https://img.shields.io/badge/Code-fff?logo=github&logoColor=000)](https://github.com/CayleyZ/SmoothSpike)
 </div>
 </div>
 
