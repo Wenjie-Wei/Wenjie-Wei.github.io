@@ -32,13 +32,6 @@ Hello! This is Wenjie Wei😀. I am currently a Research Fellow at the National 
 - Invited Oral Presentation titled "Event-Driven Learning for Spiking Neural Networks", at the 11th IEEE International Conference on CIS-RAM Young Scholars Workshop.
 - Core Contributor of the WeChat Official Account named "Progress in Brain-Inspired Intelligence", regularly shares the latest developments in the Brain-Inspired Intelligence field.
   
-# 🔥 News
-
-- *2026.07*: Joined NUS as a Research Fellow.
-- *2026.05*: Passed my Ph.D. dissertation defense.
-- *2026.03*: Submitted my Ph.D. dissertation.
-- *2024.12*: Created my personal homepage.
-
 <h1 id="-publications">📝 Selected Publications</h1>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICCV 2023</div><img src='images/iccv23.png' alt="sym" width="100%"></div></div>
